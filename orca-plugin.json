@@ -2,7 +2,7 @@
   "manifestVersion": 2,
   "id": "gitea-browser",
   "name": "Gitea Browser",
-  "version": "0.9.0",
+  "version": "0.9.1",
   "description": "Unofficial Gitea client in the layout of Orca's Tasks page: pull requests, issues, reviews, diffs and boards of a self-hosted Gitea, in the sidebar or a tab. Can write to Gitea and start agents. 繁體中文介面。",
   "engines": {
     "orca": ">=1.4.300"
@@ -128,5 +128,36 @@
       "kind": "settings:own"
     }
   ],
-  "icon": "assets/gitea.png"
+  "icon": "assets/gitea.png",
+  "cover": {
+    "path": "assets/store/cover.png",
+    "alt": "Gitea Browser: a list of pull requests in a wide tab, and a list of issues in a narrow sidebar"
+  },
+  "screenshots": [
+    {
+      "path": "assets/store/pull-requests.png",
+      "alt": "A table of nine pull requests with reviewers, checks and merge state",
+      "caption": "Pull requests, with reviewers, checks and merge state"
+    },
+    {
+      "path": "assets/store/conversation.png",
+      "alt": "A pull request with its description, comments, an approval and the Merge button",
+      "caption": "Read, comment, review and merge"
+    },
+    {
+      "path": "assets/store/files-changed.png",
+      "alt": "The changed files of a pull request, with added and removed lines",
+      "caption": "Read the changed files"
+    },
+    {
+      "path": "assets/store/project-board.png",
+      "alt": "A project board with four columns of issues",
+      "caption": "Project boards (read-only)"
+    },
+    {
+      "path": "assets/store/start-agent.png",
+      "alt": "A dialog to choose a workspace, an agent and the instructions",
+      "caption": "Start an Orca agent on a PR or an issue"
+    }
+  ]
 }

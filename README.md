@@ -1,5 +1,7 @@
 # Gitea Browser
 
+![Gitea Browser](assets/store/cover.png)
+
 **English**: This Orca plugin shows the pull requests, issues and project boards of a self-hosted Gitea server. It opens in the right sidebar or in a main tab, and it follows the layout of Orca's Tasks page. The interface is in Traditional Chinese only.
 
 - Click "Gitea" in the status bar, or press `Mod+Alt+G`. Then enter the server URL and a token.

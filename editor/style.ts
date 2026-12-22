@@ -52,7 +52,7 @@ kbd{font:10px var(--orca-font-sans);border:1px solid var(--orca-border);border-r
 
 .list{flex:1;min-height:0;overflow:auto}
 .row{--bg:var(--orca-background);display:grid;gap:12px;align-items:center;min-height:48px;padding:0 20px 0 0;border-bottom:1px solid var(--line);background:var(--bg);cursor:pointer}
-.pulls .row{grid-template-columns:92px minmax(340px,2fr) 132px 118px 128px 92px 110px;min-width:1084px}
+.pulls .row{grid-template-columns:92px minmax(340px,2fr) 164px 118px 132px 92px 110px;min-width:1120px}
 .issues .row{grid-template-columns:92px minmax(320px,1fr) 84px 100px 92px 110px;min-width:858px}
 .row:not(.heading):hover{--bg:color-mix(in srgb,var(--orca-accent) 55%,var(--orca-background))}
 .row.heading{--bg:color-mix(in srgb,var(--orca-muted) 25%,var(--orca-background));position:sticky;top:0;z-index:3;min-height:32px;font-size:11px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--orca-muted-foreground);cursor:default}
