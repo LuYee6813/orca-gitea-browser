@@ -1,0 +1,132 @@
+{
+  "manifestVersion": 2,
+  "id": "gitea-browser",
+  "name": "Gitea Browser",
+  "version": "0.9.0",
+  "description": "Unofficial Gitea client in the layout of Orca's Tasks page: pull requests, issues, reviews, diffs and boards of a self-hosted Gitea, in the sidebar or a tab. Can write to Gitea and start agents. 繁體中文介面。",
+  "engines": {
+    "orca": ">=1.4.300"
+  },
+  "execution": "trusted-worker",
+  "pluginApi": 1,
+  "main": "src/worker.ts",
+  "contributes": {
+    "panels": [
+      {
+        "id": "gitea",
+        "title": "Gitea",
+        "icon": "branch",
+        "entry": "editor/main.ts",
+        "ui": "html",
+        "whenHidden": "keep"
+      }
+    ],
+    "customEditors": [
+      {
+        "id": "board",
+        "title": "Gitea 任務",
+        "entry": "editor/main.ts",
+        "frame": "isolated",
+        "filenames": [
+          "Gitea 任務"
+        ],
+        "icon": "assets/gitea.png"
+      }
+    ],
+    "commands": [
+      {
+        "id": "open",
+        "title": "開啟 Gitea 任務",
+        "replaces": "view.tasks"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "open",
+        "key": "Mod+Alt+G"
+      }
+    ],
+    "statusBarItems": [
+      {
+        "id": "gitea-right",
+        "text": "Gitea",
+        "tooltip": "開啟 Gitea 任務",
+        "command": "open",
+        "alignment": "right",
+        "icon": "branch"
+      },
+      {
+        "id": "gitea-left",
+        "text": "Gitea",
+        "tooltip": "開啟 Gitea 任務",
+        "command": "open",
+        "alignment": "left",
+        "icon": "branch"
+      }
+    ],
+    "themes": [
+      {
+        "id": "gitea-light",
+        "title": "Gitea Light",
+        "path": "themes/gitea-light.json"
+      },
+      {
+        "id": "gitea-dark",
+        "title": "Gitea Dark",
+        "path": "themes/gitea-dark.json"
+      }
+    ],
+    "settings": [
+      {
+        "key": "button",
+        "title": "狀態列按鈕位置",
+        "description": "「Gitea」按鈕放在視窗底部狀態列的哪一側。隱藏後仍可用 Ctrl+Alt+G 或命令面板開啟。",
+        "type": "string",
+        "default": "right",
+        "enum": [
+          "right",
+          "left",
+          "hidden"
+        ],
+        "enumLabels": [
+          "右下角",
+          "左下角",
+          "隱藏"
+        ]
+      },
+      {
+        "key": "place",
+        "title": "開啟方式",
+        "description": "狀態列按鈕、快捷鍵和「開啟任務」要打開哪裡。側邊欄不需要檔案，所以沒有路徑列。",
+        "type": "string",
+        "default": "sidebar",
+        "enum": [
+          "sidebar",
+          "tab"
+        ],
+        "enumLabels": [
+          "右側邊欄",
+          "主面板分頁"
+        ]
+      }
+    ]
+  },
+  "capabilities": [
+    {
+      "kind": "storage:own"
+    },
+    {
+      "kind": "secrets:own"
+    },
+    {
+      "kind": "workspace:read"
+    },
+    {
+      "kind": "workspace:write"
+    },
+    {
+      "kind": "settings:own"
+    }
+  ],
+  "icon": "assets/gitea.png"
+}
